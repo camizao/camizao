@@ -3,6 +3,7 @@
 - 🌱 I’m currently learning GIT and AWS
 - 💞️ I’m looking to collaborate on 
 - 📫 How to reach me eduardo.camizao@gmail.com
+- Jesus is alive!
 
 <!---
 camizao/camizao is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
